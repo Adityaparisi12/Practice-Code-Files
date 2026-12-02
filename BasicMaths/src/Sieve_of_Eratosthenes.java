@@ -31,6 +31,5 @@ public class Sieve_of_Eratosthenes
 				System.out.println(i+" ");
 			}
 		}
-		
 	}
 }
