@@ -2,6 +2,7 @@ package Recursion_Basics;
 
 public class Basic_Programm 
 {
+	// print number 1 to n.
 	public static void main(String[] args) 
 	{
 		print(1);
