@@ -9,7 +9,9 @@ public class Sort_Colors
 	// The array has two 0s, two 1s, and two 2s. Sorting them in-place places all 0s first, then all 1s, then all 2s.
 	public static void main(String[] args) 
 	{
-		// this is the best approach using 
+		// this is the normal approach. time complexity is o(n)2.
+		
+		// best approach we can do using merge sort.
 		Scanner sc=new Scanner(System.in);
 		int n=sc.nextInt();
 		int arr[]=new int[n];
