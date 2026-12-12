@@ -32,5 +32,9 @@ public class Loop_Through_A_HashMap
 		{
 			System.out.println(parisi+"->"+map.get(parisi));
 		}
+		
+		// using map.keySet we can iterate and map.EntrySet also we can iterate.
+		
+		// we can iterate in two ways.
 	}
 }
